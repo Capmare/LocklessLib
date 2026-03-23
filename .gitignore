@@ -1,0 +1,67 @@
+# CLion
+.idea/
+*.iml
+*.iws
+*.ipr
+cmake-build-*/
+cmake-build-debug/
+cmake-build-release/
+cmake-build-relwithdebinfo/
+
+# Build artifacts
+build/
+out/
+dist/
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+*.lib
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.cmake
+
+# Compilation databases
+compile_commands.json
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDEs (if using multiple)
+.vscode/
+.vs/
+*.swp
+*.swo
+*~
+
+# Dependencies (adjust based on your setup)
+vcpkg_installed/
+conan/
+.conan2/
+
+# Generated files
+*.mod
+*.sum
+
+# Temp files
+*.tmp
+*.bak
+*.log
+
+# Optional: if using Qt
+*_autogen/
+moc_*.cpp
+ui_*.h
+qrc_*.cpp
